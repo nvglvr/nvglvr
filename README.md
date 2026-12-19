@@ -98,8 +98,3 @@
   <!-- Profile Details Card (Shows Total Repos, Stars, Followers, Commits) -->
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nvglvr&theme=tokyonight" alt="GitHub Profile Details" width="100%" />
 </p>
-
-<p align="center">
-  <!-- Contribution Activity / Commit Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nvglvr&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" width="100%" />
-</p>
