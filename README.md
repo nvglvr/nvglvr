@@ -1,31 +1,105 @@
 <h1 align="center">Hi 👋, I'm Amitayush</h1>
-<h3 align="center">Robotics & simulation enthusiast</h3>
+<h3 align="center">Robotics & Simulation Enthusiast | Mechatronics & Automation Engineering</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nvglvr&label=Profile%20views&color=0e75b6&style=flat" alt="nvglvr" /> </p>
-
-- 🌱 I’m currently learning **ROS 2, Gazebo simulation, C++ for scientific computing, ROOT / HEP software basics**
-
-- 👯 I’m looking to collaborate on **Open-source robotics and HEP tooling (JdeRobot, CERN-HSF)**
-
-- 🤝 I’m looking for help with **Understanding large C++ codebases and contributing my first PRs to open-source projects**
-
-- 💬 Ask me about **Drone simulation, Gazebo, Python, ROS**
-
-- 📫 How to reach me **amitayush00123@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/linkedin.com/in/amitayush-407359368" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/amitayush-407359368" height="30" width="40" /></a>
-<a href="https://kaggle.com/amitayush" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="amitayush" height="30" width="40" /></a>
-<a href="https://instagram.com/amitayush.17" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="amitayush.17" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/nonveglover" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="nonveglover" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=nvglvr&label=Profile%20views&color=7aa2f7&style=for-the-badge" alt="nvglvr profile views" />
+  <img src="https://img.shields.io/github/followers/nvglvr?label=Followers&style=for-the-badge&color=bb9af7&logo=github" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/nvglvr?label=Total%20Stars&style=for-the-badge&color=e0af68&logo=github" alt="Total Stars" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com/amplify/" target="_blank" rel="noreferrer"> <img src="https://docs.amplify.aws/assets/logo-dark.svg" alt="amplify" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=nvglvr&show_icons=true&locale=en&layout=compact" alt="nvglvr" /></p>
+### 👨‍💻 About Me
+- 🌱 Currently learning **ROS 2, Gazebo simulation, C++ for scientific computing, and ROOT / HEP software basics**
+- 👯 Looking to collaborate on **Open-source robotics and HEP tooling (JdeRobot, CERN-HSF)**
+- 🤝 Looking for help with **Navigating large C++ codebases and contributing my first PRs to open-source projects**
+- 💬 Ask me about **Drone simulation, Gazebo, Python, and ROS**
+- 📫 How to reach me: **[amitayush00123@gmail.com](mailto:amitayush00123@gmail.com)**
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nvglvr&show_icons=true&theme=tokyonight&locale=en" alt="nvglvr" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nvglvr&theme=dark" alt="nvglvr" /></p>
+### 🌐 Connect With Me
+<p align="left">
+  <a href="https://linkedin.com/in/amitayush-407359368" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://kaggle.com/amitayush" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white" alt="Kaggle" />
+  </a>
+  <a href="https://www.codechef.com/users/nonveglover" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=CodeChef&logoColor=white" alt="CodeChef" />
+  </a>
+  <a href="https://instagram.com/amitayush.17" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</p>
+
+---
+
+### 🛠️ Languages & Tools
+
+**Languages**  
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Robotics, ML & Data**  
+![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+
+**Tools, Backend & DevOps**  
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![AWS Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=for-the-badge&logo=awsamplify&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+---
+
+### 🚀 Featured Projects
+<!-- Replace REPO_NAME_1 and REPO_NAME_2 with your actual GitHub repository names -->
+<p align="center">
+  <a href="https://github.com/nvglvr/Drone_simulation_gazebo">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=nvglvr&repo=Drone_simulation_gazebo&theme=tokyonight&hide_border=true" alt="Drone_simulation_gazebo" />
+  </a>
+  <a href="https://github.com/nvglvr/Go-Cattle">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=nvglvr&repo=Go-Cattle&theme=tokyonight&hide_border=true" alt="Go-Cattle" />
+  </a>
+</p>
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <!-- Main Stats: Stars, Commits, PRs, Issues, Contribs -->
+  <img src="https://github-readme-stats.vercel.app/api?username=nvglvr&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Amitayush's GitHub Stats" height="175" />
+  <!-- Top Languages -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nvglvr&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="175" />
+</p>
+
+<p align="center">
+  <!-- Contribution Streak -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nvglvr&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <!-- Profile Details Card (Shows Total Repos, Stars, Followers, Commits) -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nvglvr&theme=tokyonight" alt="GitHub Profile Details" width="100%" />
+</p>
+
+<p align="center">
+  <!-- Contribution Activity / Commit Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nvglvr&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" width="100%" />
+</p>
