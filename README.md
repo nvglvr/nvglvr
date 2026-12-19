@@ -3,8 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nvglvr&label=Profile%20views&color=0e75b6&style=flat" alt="nvglvr" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=nvglvr" alt="nvglvr" /></a> </p>
-
 - 🌱 I’m currently learning **ROS 2, Gazebo simulation, C++ for scientific computing, ROOT / HEP software basics**
 
 - 👯 I’m looking to collaborate on **Open-source robotics and HEP tooling (JdeRobot, CERN-HSF)**
