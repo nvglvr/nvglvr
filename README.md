@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Amitayush</h1>
 <h3 align="center">Robotics & Simulation Enthusiast | Mechatronics & Automation Engineering</h3>
 
-<p align="center">
+<p align="center"> 
   <img src="https://komarev.com/ghpvc/?username=nvglvr&label=Profile%20views&color=7aa2f7&style=for-the-badge" alt="nvglvr profile views" />
   <img src="https://img.shields.io/github/followers/nvglvr?label=Followers&style=for-the-badge&color=bb9af7&logo=github" alt="GitHub followers" />
   <img src="https://img.shields.io/github/stars/nvglvr?label=Total%20Stars&style=for-the-badge&color=e0af68&logo=github" alt="Total Stars" />
