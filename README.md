@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Amitayush</h1>
-<h3 align="center">Robotics & Simulation Enthusiast | Mechatronics & Automation Engineering</h3>
+<h3 align="center">Robotics & Automation Enthusiast | Mechatronics & Automation Engineering</h3>
 
 <p align="center"> 
   <img src="https://img.shields.io/github/followers/nvglvr?label=Followers&style=for-the-badge&color=bb9af7&logo=github" alt="GitHub followers" />
